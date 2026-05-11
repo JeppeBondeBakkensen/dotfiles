@@ -1,0 +1,4 @@
+tap "homebrew/bundle"
+
+# Full LaTeX distribution for macOS. This is large and can take a long time.
+cask "mactex"

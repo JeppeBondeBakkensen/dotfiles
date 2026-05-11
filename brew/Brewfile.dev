@@ -1,0 +1,34 @@
+tap "homebrew/bundle"
+
+# Python runtime.
+brew "python"
+
+# Fast Python package and project manager.
+brew "uv"
+
+# JavaScript runtime, needed for TypeScript tooling.
+brew "node"
+
+# TypeScript compiler.
+brew "typescript"
+
+# TypeScript language server for editors.
+brew "typescript-language-server"
+
+# Modern C#/.NET SDK.
+brew "dotnet"
+
+# GNU C/C++ compiler.
+brew "gcc"
+
+# LLVM/Clang compiler toolchain.
+brew "llvm"
+
+# C/C++ build system generator.
+brew "cmake"
+
+# Build tool used by many C/C++ projects.
+brew "make"
+
+# Terminal editor.
+brew "neovim"

@@ -1,0 +1,1 @@
+-- Neovim setup will be added after the base dotfiles are in place.

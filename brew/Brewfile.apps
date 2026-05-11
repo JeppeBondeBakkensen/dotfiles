@@ -1,0 +1,19 @@
+tap "homebrew/bundle"
+
+# Terminal emulator.
+cask "ghostty"
+
+# Code editor.
+cask "visual-studio-code"
+
+# Browser.
+cask "google-chrome"
+
+# Music app.
+cask "spotify"
+
+# Chat app.
+cask "discord"
+
+# Notes app.
+cask "obsidian"
