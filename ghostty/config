@@ -5,3 +5,20 @@ macos-titlebar-style = tabs
 window-padding-x = 8
 window-padding-y = 8
 confirm-close-surface = false
+
+# macOS-style editing shortcuts for terminal applications such as Neovim.
+# "super" is the Command key on macOS. These send private key sequences
+# that are mapped in the Neovim config.
+keybind = super+z=text:\x1b[25~
+keybind = super+r=text:\x1b[26~
+keybind = super+s=text:\x1b[33~
+keybind = super+j=text:\x1b[34~
+keybind = super+c=text:\x1b[28~
+keybind = super+v=text:\x1b[29~
+keybind = super+left=text:\x1b[31~
+keybind = super+right=text:\x1b[32~
+keybind = shift+left=text:\x1b[1;2D
+keybind = shift+right=text:\x1b[1;2C
+keybind = shift+up=text:\x1b[1;2A
+keybind = shift+down=text:\x1b[1;2B
+keybind = super+a=text:\x01

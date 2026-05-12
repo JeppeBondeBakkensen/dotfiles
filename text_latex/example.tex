@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+
+\input{sty.tex}
+
+\title{Small LaTeX Example}
+\author{Jeppe}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{First Section}
+
+This is a small LaTeX document for testing Neovim, VimTeX, latexmk, and Sioyek.
+
+\section{Apples}
+
+Apples are crisp fruits that come in many colors, including red, green, and yellow.
+They are often eaten fresh, baked into pies, or pressed into juice.
+Because they store well and are easy to carry, apples are a simple everyday snack.
+
+\section{Math}
+
+Here is a simple equation:
+\[
+    E = mc^2
+\]
+
+And here is an aligned equation:
+\begin{align}
+  a^2 + b^2 &= c^2 \sum_{i=1}^{k-1} \\
+  x &= \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} \coprod_{2}^{3} \prod_{i=1}^{n}  \sum_{n=1}^{k}
+\end{align}
+
+These are a test sentence.
+This is bad punctuation, and this is another sentence
+I have an apple.
+This are a test sentence.
+I have an apple.
+This is bad punctuation, and this is another sentence.
+This sentence has two spaces.
+This is is a repeated word.
+this sentence does not start with a capital letter.
+The results shows that the algorithm work.
+We received the data yesterday.
+The function return a value.
+This is a very very long sentence that keeps going and going without much structure and it probably should be split into smaller sentences because it becomes
+
+ \section{Workflow}
+
+
+Open this file in Neovim, then use:
+
+\begin{itemize}
+  \item \texttt{Space ll} to compile.
+  \item \texttt{Space lv} to open the PDF in Sioyek.
+  \item \texttt{Space le} to show LaTeX errors.
+\end{itemize}
+
+\parencite{testTesta}
+
+\printbibliography
+
+\end{document}

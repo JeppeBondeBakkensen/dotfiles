@@ -15,6 +15,12 @@ brew "typescript"
 # TypeScript language server for editors.
 brew "typescript-language-server"
 
+# English grammar and punctuation language server for editors.
+brew "harper"
+
+# Parser generator needed by nvim-treesitter for some languages.
+brew "tree-sitter-cli"
+
 # Modern C#/.NET SDK.
 brew "dotnet"
 
@@ -32,3 +38,6 @@ brew "make"
 
 # Terminal editor.
 brew "neovim"
+
+# OpenAI coding agent CLI.
+cask "codex"

@@ -17,3 +17,5 @@ cask "discord"
 
 # Notes app.
 cask "obsidian"
+
+cask "zotero"

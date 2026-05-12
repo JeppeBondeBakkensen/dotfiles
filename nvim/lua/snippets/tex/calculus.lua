@@ -1,0 +1,107 @@
+local ms = require("snippets.tex.context").math
+local ls = require("luasnip")
+local i = ls.insert_node
+local t = ls.text_node
+
+return {
+  ms("sum", {
+    t("\\sum_{"),
+    i(1, "i=1"),
+    t("}^{"),
+    i(2, "n"),
+    t("} "),
+    i(0),
+  }),
+  ms("prod", {
+    t("\\prod_{"),
+    i(1, "i=1"),
+    t("}^{"),
+    i(2, "n"),
+    t("} "),
+    i(0),
+  }),
+  ms("coprod", {
+    t("\\coprod_{"),
+    i(1),
+    t("}^{"),
+    i(2),
+    t("} "),
+    i(0),
+  }),
+  ms("bigcup", {
+    t("\\bigcup_{"),
+    i(1, "i \\in I"),
+    t("} "),
+    i(0),
+  }),
+  ms("bigcap", {
+    t("\\bigcap_{"),
+    i(1, "i \\in I"),
+    t("} "),
+    i(0),
+  }),
+  ms("int", {
+    t("\\int_{"),
+    i(1, "a"),
+    t("}^{"),
+    i(2, "b"),
+    t("} "),
+    i(3, "f(x)"),
+    t(" \\, d"),
+    i(4, "x"),
+    i(0),
+  }),
+  ms("iint", {
+    t("\\iint_{"),
+    i(1, "D"),
+    t("} "),
+    i(2, "f(x,y)"),
+    t(" \\, d"),
+    i(3, "A"),
+    i(0),
+  }),
+  ms("iiint", {
+    t("\\iiint_{"),
+    i(1, "D"),
+    t("} "),
+    i(2, "f(x,y,z)"),
+    t(" \\, d"),
+    i(3, "V"),
+    i(0),
+  }),
+  ms("lim", {
+    t("\\lim_{"),
+    i(1, "n \\to \\infty"),
+    t("} "),
+    i(0),
+  }),
+  ms("limto", {
+    t("\\lim_{"),
+    i(1, "x"),
+    t(" \\to "),
+    i(2, "a"),
+    t("} "),
+    i(0),
+  }),
+  ms("deriv", {
+    t("\\frac{\\mathrm{d}"),
+    i(1, "f"),
+    t("}{\\mathrm{d}"),
+    i(2, "x"),
+    t("}"),
+  }),
+  ms("pderiv", {
+    t("\\frac{\\partial "),
+    i(1, "f"),
+    t("}{\\partial "),
+    i(2, "x"),
+    t("}"),
+  }),
+  ms("eval", {
+    t("\\left. "),
+    i(1),
+    t(" \\right|_{"),
+    i(2),
+    t("}"),
+  }),
+}

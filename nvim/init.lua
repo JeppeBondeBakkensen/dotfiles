@@ -1,1 +1,7 @@
--- Neovim setup will be added after the base dotfiles are in place.
+require("core.options")
+require("core.keymaps")
+require("core.language").setup()
+require("core.codex").setup()
+require("core.terminal").setup()
+require("core.autocmds")
+require("core.lazy")
