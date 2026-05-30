@@ -1,7 +1,7 @@
-require("core.options")
-require("core.keymaps")
-require("core.language").setup()
-require("core.codex").setup()
-require("core.terminal").setup()
-require("core.autocmds")
-require("core.lazy")
+vim.g.mapleader = " "
+vim.g.maplocalleader = "\\"
+
+require("config.options")
+require("config.lazy")
+require("config.lsp")
+require("config.keymaps")

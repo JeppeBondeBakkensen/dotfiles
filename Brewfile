@@ -1,5 +1,3 @@
-tap "homebrew/bundle"
-
 # Core tools
 # Version control for code and dotfiles.
 brew "git"
@@ -56,7 +54,11 @@ brew "typescript-language-server"
 brew "harper"
 brew "tree-sitter-cli"
 brew "dotnet"
+brew "rustup"
+brew "rust-analyzer"
 brew "gcc"
+brew "pkgconf"
+brew "raylib"
 brew "llvm"
 brew "cmake"
 brew "make"

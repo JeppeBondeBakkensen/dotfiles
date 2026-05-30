@@ -8,5 +8,13 @@
   "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
   "terminal.integrated.defaultProfile.osx": "zsh",
   "git.autofetch": true,
-  "workbench.startupEditor": "none"
+  "workbench.colorTheme": "Tokyo Night Storm",
+  "workbench.startupEditor": "none",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "csharp": false
+  },
 }

@@ -1,2 +1,4 @@
 .DS_Store
 *.backup.*
+nvim/lazy-lock.json
+nvim/lazyvim.json

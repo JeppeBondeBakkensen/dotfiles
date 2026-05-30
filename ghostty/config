@@ -1,24 +1,29 @@
 font-family = "JetBrainsMono Nerd Font"
 font-size = 14
-theme = TokyoNight Night
+theme = TokyoNight Storm
 macos-titlebar-style = tabs
 window-padding-x = 8
 window-padding-y = 8
 confirm-close-surface = false
+cursor-style = bar
+cursor-style-blink = false
 
-# macOS-style editing shortcuts for terminal applications such as Neovim.
-# "super" is the Command key on macOS. These send private key sequences
-# that are mapped in the Neovim config.
-keybind = super+z=text:\x1b[25~
-keybind = super+r=text:\x1b[26~
-keybind = super+s=text:\x1b[33~
-keybind = super+j=text:\x1b[34~
-keybind = super+c=text:\x1b[28~
-keybind = super+v=text:\x1b[29~
-keybind = super+left=text:\x1b[31~
-keybind = super+right=text:\x1b[32~
-keybind = shift+left=text:\x1b[1;2D
-keybind = shift+right=text:\x1b[1;2C
-keybind = shift+up=text:\x1b[1;2A
-keybind = shift+down=text:\x1b[1;2B
-keybind = super+a=text:\x01
+# Jump to the Uni folder in iCloud Drive.
+keybind = super+u=text:cd "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Uni"\n
+keybind = super+d=text:cd "/Users/jeppebondebakkensen/dotfiles"\n
+keybind = super+r=text:cd "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Uni/Programmering/Rad/implemetering_RAD/Implementeringsprojekt"\n
+# Send macOS-style editor shortcuts through to Neovim.
+keybind = super+z=text:\x1b[122;9u
+keybind = super+shift+z=text:\x1b[90;10u
+keybind = super+a=text:\x1b[97;9u
+keybind = super+c=text:\x1b[99;9u
+keybind = super+v=text:\x1b[118;9u
+keybind = super+x=text:\x1b[120;9u
+keybind = super+s=text:\x1b[115;9u
+keybind = super+period=text:\x1b[46;9u
+keybind = super+shift+digit_7=text:\x1b[55;10u
+keybind = super+/=text:\x1b[55;10u
+keybind = super+j=text:\x1b[106;9u
+keybind = super+p=text:\x1b[112;9u
+keybind = super+left=text:\x1b[1;9D
+keybind = super+right=text:\x1b[1;9C

@@ -11,8 +11,11 @@ fi
 if command -v brew >/dev/null 2>&1; then
   export HOMEBREW_PREFIX="$(brew --prefix)"
   export DOTNET_ROOT="$HOMEBREW_PREFIX/opt/dotnet/libexec"
+  export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$PATH"
   export PATH="$DOTNET_ROOT:$PATH"
 fi
+
+export PATH="$HOME/.cargo/bin:$PATH"
 
 if command -v eza >/dev/null 2>&1; then
   alias ll="eza -lah --git"
@@ -29,6 +32,7 @@ fi
 
 alias gs="git status"
 alias lg="lazygit"
+alias pdf="sioyek"
 
 if command -v fzf >/dev/null 2>&1; then
   source <(fzf --zsh)

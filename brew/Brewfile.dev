@@ -1,5 +1,3 @@
-tap "homebrew/bundle"
-
 # Python runtime.
 brew "python"
 
@@ -24,8 +22,19 @@ brew "tree-sitter-cli"
 # Modern C#/.NET SDK.
 brew "dotnet"
 
+# Rust toolchain manager.
+brew "rustup"
+
+# Rust language server for editors.
+brew "rust-analyzer"
+
 # GNU C/C++ compiler.
 brew "gcc"
+
+# pkg-config implementation for discovering C library flags.
+brew "pkgconf"
+
+brew "raylib"
 
 # LLVM/Clang compiler toolchain.
 brew "llvm"

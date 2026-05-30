@@ -68,10 +68,12 @@ link_dotfiles() {
   step "Linking dotfiles"
 
   link_file "$DOTFILES_DIR/git/.gitconfig" "$HOME/.gitconfig"
+  link_file "$DOTFILES_DIR/editorconfig/.editorconfig" "$HOME/.editorconfig"
   link_file "$DOTFILES_DIR/zsh/.zshrc" "$HOME/.zshrc"
   link_file "$DOTFILES_DIR/starship/starship.toml" "$HOME/.config/starship.toml"
   link_file "$DOTFILES_DIR/ghostty/config" "$HOME/.config/ghostty/config"
   link_file "$DOTFILES_DIR/vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
+  link_file "$DOTFILES_DIR/vscode/snippets" "$HOME/Library/Application Support/Code/User/snippets"
   link_file "$DOTFILES_DIR/nvim" "$HOME/.config/nvim"
 }
 
@@ -87,6 +89,24 @@ install_vscode_extensions() {
   else
     echo "VS Code CLI 'code' was not found. Open VS Code and install the shell command, then install extensions from vscode/extensions.txt."
   fi
+}
+
+install_rust_toolchain() {
+  step "Installing Rust toolchain"
+
+  export PATH="$(brew --prefix rustup)/bin:$HOME/.cargo/bin:$PATH"
+
+  if ! command -v rustup >/dev/null 2>&1; then
+    echo "rustup was not found after brew install."
+    exit 1
+  fi
+
+  if ! rustup toolchain list 2>/dev/null | grep -q '^stable'; then
+    rustup toolchain install stable
+  fi
+
+  rustup default stable
+  rustup component add rustfmt clippy rust-analyzer
 }
 
 apply_macos_settings() {
@@ -119,6 +139,7 @@ case "$INSTALL_TARGET" in
   all)
     brew_bundle core
     brew_bundle dev
+    install_rust_toolchain
     brew_bundle apps
     brew_bundle fonts
     brew_bundle latex
@@ -131,7 +152,11 @@ case "$INSTALL_TARGET" in
     link_dotfiles
     apply_macos_settings
     ;;
-  dev|apps|fonts|latex)
+  dev)
+    brew_bundle "$INSTALL_TARGET"
+    install_rust_toolchain
+    ;;
+  apps|fonts|latex)
     brew_bundle "$INSTALL_TARGET"
     ;;
   links)
