@@ -1,0 +1,25 @@
+theme = tokyo-night-storm
+font-family = JetBrains Mono
+font-size = 12
+window-width = 120
+window-height = 30
+background-opacity = 1.0
+cursor-style = bar
+macos-titlebar-style = tabs
+
+keybind = cmd+shift+r=text:cd "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/70-79 Projekter"\n
+
+keybind = cmd+shift+l=text:cd "/Users/jeppebondebakkensen/.config/nvim"\n
+
+# Let Cmd+C/X/Z reach Neovim:
+# Cmd+C copies a Ghostty selection if there is one, otherwise passes the key on.
+keybind = performable:super+c=copy_to_clipboard
+# Cmd+Z / Cmd+Shift+Z go to the app instead of Ghostty's own undo/redo (reopening closed tabs).
+keybind = super+z=unbind
+keybind = super+shift+z=unbind
+# Cmd+A goes to the app (Neovim: select all) instead of selecting the terminal screen.
+keybind = super+a=unbind
+
+# Cmd+Shift+7 (Cmd+/ on a Danish keyboard) goes to Neovim as "toggle comment"
+# instead of opening the Help menu. Sends the code Neovim reads as <D-S-7>.
+keybind = super+shift+digit_7=csi:55;10u
